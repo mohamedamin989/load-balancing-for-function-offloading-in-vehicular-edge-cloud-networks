@@ -1,32 +1,43 @@
 # Load Balancing for Function Offloading in Vehicular Edge/Cloud Networks
 
-This project explores function offloading behavior in vehicular edge/cloud environments with a machine learning workflow based on synthetic data generation and neural network training.
+Master thesis project focused on learning-based execution-time prediction for offloaded functions in vehicular edge/cloud networks.
 
-## Project overview
+## Overview
 
-- Developed a script for synthetic data generation representing offloaded functions.
-- Trained a neural network model to predict execution time.
-- Built an integrated setup for testing and evaluation.
+The workflow models offloading scenarios through synthetic data generation, trains a neural model for execution-time prediction, and provides an integrated test setup.
+
+## Key contributions
+
+- Developed a synthetic-data generation script representing function offloading behavior.
+- Trained a neural network model to predict execution time under varying offloading conditions.
+- Built an integrated testing flow combining generated data and model evaluation.
+
+## Tech stack
+
+- Python
+- TensorFlow
+- NumPy / Pandas
+- Jupyter Notebook
 
 ## Repository contents
 
-- `synthetic_data_generator.py`: Synthetic dataset generation script for offloading scenarios.
+- `synthetic_data_generator.py`: Synthetic dataset generation for offloading scenarios.
 - `nn_dataset_per_tick.csv`: Generated dataset used for model training.
-- `final_model_training.ipynb`: Notebook containing neural network training and evaluation pipeline.
+- `final_model_training.ipynb`: Notebook for model training and evaluation.
 
-## How to run
+## Repro steps
 
-1. Create a Python environment.
-2. Install required dependencies used in the script and notebook (for example: NumPy, Pandas, scikit-learn, TensorFlow/PyTorch, Matplotlib).
-3. (Optional) Regenerate synthetic data:
+1. Create and activate a Python environment.
+2. Install dependencies used by the script and notebook (for example: NumPy, Pandas, scikit-learn, TensorFlow, Matplotlib).
+3. (Optional) Regenerate dataset:
 
 ```bash
 python3 synthetic_data_generator.py
 ```
 
-4. Open and run `final_model_training.ipynb` for training and testing.
+4. Open and run `final_model_training.ipynb`.
 
 ## Notes
 
-- The included CSV reflects generated synthetic data for this project version.
-- You can adjust generator parameters in `synthetic_data_generator.py` to produce new scenarios.
+- The included CSV is the generated synthetic dataset used in this project version.
+- You can modify generation parameters in `synthetic_data_generator.py` to create additional scenarios.
